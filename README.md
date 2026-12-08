@@ -22,6 +22,13 @@ JavaScript · TypeScript · React · Vue · Angular · Material UI · Webpack ·
 - [帶前端團隊導入自動化測試：一位 Frontend Lead 的實戰心得](https://medium.com/@necpoctt/e127c9e2b692)
 - [React、Vue、Angular 都用過之後：我怎麼幫團隊選前端框架](https://medium.com/@necpoctt/225a23933e21)
 
+## 範例網站 Demos
+
+- [Next.js App Router 範例](https://nextjs-app-router-necpoctt.vercel.app/)：Server Component、Client Component、渲染模式與 Metadata API（[原始碼](https://github.com/necpoctt/nextjs-app-router-demo)）
+- [Nuxt SSR 範例](https://nuxt-ssr-necpoctt.vercel.app/)：useFetch、routeRules、useSeoMeta 與 server API（[原始碼](https://github.com/necpoctt/nuxt-ssr-demo)）
+- [微前端示範：React 與 Vue 元件在同一頁共存](https://micro-frontend-demo-mu.vercel.app/)（[原始碼](https://github.com/necpoctt/micro-frontend-demo)）
+- [Angular 21 + Kendo UI 企業後台範例](https://angular-kendo-ui-demo.vercel.app/)（[原始碼](https://github.com/necpoctt/angular-kendo-ui-demo)）
+
 ## 找到我 Links
 
 - 個人網站：[necpoctt.github.io](https://necpoctt.github.io/)
