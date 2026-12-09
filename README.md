@@ -15,6 +15,7 @@ JavaScript · TypeScript · React · Vue · Angular · Material UI · Webpack ·
 
 ## 文章 Articles
 
+- [前端工程師也要懂的 SEO：meta、結構化資料與 sitemap 實作](https://medium.com/@necpoctt/f911fd52ec9e)
 - [Code Review 怎麼做才有效：一位 Frontend Lead 的原則與檢查清單](https://medium.com/@necpoctt/c70b7a975d93)
 - [Angular 21 + Kendo UI Grid：用一個 State 物件搞定分頁、排序、篩選](https://medium.com/@necpoctt/fa0ca4dda37d)（[範例程式碼](https://github.com/necpoctt/angular-kendo-ui-demo)）
 - [React + MUI 做 RWD：桌機和手機分開元件，搭配 react-window 處理大量資料](https://medium.com/@necpoctt/6d68eb93df83)（[範例程式碼](https://github.com/necpoctt/reactMuiRWD)）
